@@ -1,16 +1,25 @@
-## Hi there 👋
+### Olá! Eu sou a Nelmira Romão Miranda 👋
 
-<!--
-**nelmiramiranda/nelmiramiranda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de *Análise e Desenvolvimento de Sistemas*, unindo base analítica e investigação social com desenvolvimento de software e análise de dados para construir soluções práticas e úteis.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias & Ferramentas
+
+- *Linguagens:* Python, Java, SQL
+- *Análise de Dados & IA:* Google Colab, Google GenAI SDK
+- *Bases de Dados & Ambiente:* DBeaver, Git, GitHub, VS Code
+
+---
+
+### 📌 Projeto em Destaque
+
+- **[Guia-Cidadao-IA](https://github.com/nelmiramiranda/Guia-Cidadao-IA):** Assistente virtual inteligente em Python e Google GenAI para facilitar o acesso a direitos cidadãos.
+
+---
+
+### 📫 Contacto & Localização
+
+- *Localização:* Curitiba, PR – Brasil
+- *GitHub:* [@nelmiramiranda](https://github.com/nelmiramiranda)
+-
